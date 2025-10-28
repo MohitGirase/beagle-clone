@@ -1,0 +1,55 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    padding: 12px;
+    display: block;
+}
+
+a{
+    text-decoration: none;
+}
+
+/* Section 1 */
+
+.top{
+    border:1px solid;
+    padding: 12px;
+}
+
+.header{
+    margin-bottom: 22px;
+    text-decoration: underline;
+}
+
+.para{
+    margin-bottom: 22px;
+}
+
+/* Section 2 */
+
+.image{
+    margin-top: 12px;
+}
+
+.container{
+    margin-bottom: 12px;
+}
+
+img{
+    width: 300px;
+}
+
+/* Section 3 */
+
+.trivia{
+    margin-top: 12px;
+}
+
+.list-container{
+    padding: 0px 18px;
+}
+
